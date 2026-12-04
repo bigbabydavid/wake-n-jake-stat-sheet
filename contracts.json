@@ -216,19 +216,21 @@
   },
   "621112": {
    "name": "Paul Blackburn",
-   "summary": "1 yr, $2M (2026)",
-   "total": 2000000,
-   "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 2000000,
+   "summary": "2 yr, $14M (2027-28)",
+   "total": 14000000,
+   "years": 2,
+   "start": 2027,
+   "end": 2028,
+   "aav": 7000000,
    "seasons": {
-    "2026": 2000000
+    "2027": 7000000,
+    "2028": 7000000
    },
    "tags": {
-    "2027": "FREE AGENT"
+    "2029": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, Yankees payroll 2026"
+   "source": "FanGraphs Roster Resource, New York Yankees payroll 2027",
+   "note": "Previous deal: 1 yr, $2M (2026)."
   },
   "605242": {
    "name": "Michael Fulmer",
@@ -1276,15 +1278,16 @@
    "end": 2030,
    "aav": 27000000,
    "seasons": {
-    "2027": 30000000,
-    "2028": 30000000,
+    "2027": 24000000,
+    "2028": 36000000,
     "2029": 24000000,
     "2030": 24000000
    },
    "source": "FanGraphs Roster Resource, San Diego Padres payroll 2027",
    "tags": {
     "2031": "FREE AGENT"
-   }
+   },
+   "team": "San Diego Padres"
   },
   "665487": {
    "name": "Fernando Tatis Jr.",
@@ -1361,18 +1364,18 @@
   },
   "601713": {
    "name": "Nick Pivetta",
-   "summary": "3 yr, $41M (2025-28), 2027 club option; can opt out after 2027",
-   "total": 41000000,
-   "years": 3,
-   "start": 2025,
-   "end": 2028,
-   "aav": 13750000,
+   "summary": "1 yr, $10M (2027), 2028 club option; option is conditional",
+   "total": 10000000,
+   "years": 1,
+   "start": 2027,
+   "end": 2027,
+   "aav": 10000000,
    "seasons": {
-    "2026": 20500000,
-    "2027": 14000000,
-    "2028": 18000000
+    "2027": 10000000
    },
-   "source": "FanGraphs Roster Resource, Padres payroll 2026"
+   "source": "FanGraphs Roster Resource, Washington Nationals payroll 2027",
+   "tags": {},
+   "team": "Washington Nationals"
   },
   "630105": {
    "name": "Jake Cronenworth",
@@ -1428,19 +1431,21 @@
   },
   "657656": {
    "name": "Ramón Laureano",
-   "summary": "2 yr, $10.5M (2025-26; 2026 club option exercised)",
-   "total": 10500000,
-   "years": 2,
-   "start": 2025,
-   "end": 2026,
-   "aav": 6500000,
+   "summary": "1 yr, $10M (2027)",
+   "total": 10000000,
+   "years": 1,
+   "start": 2027,
+   "end": 2027,
+   "aav": 10000000,
    "seasons": {
-    "2026": 6500000
+    "2027": 10000000
    },
    "tags": {
-    "2027": "FREE AGENT"
+    "2028": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, Padres payroll 2026"
+   "source": "FanGraphs Roster Resource, Philadelphia Phillies payroll 2027",
+   "note": "Previous deal: 2 yr, $10.5M (2025-26; 2026 club option exercised).",
+   "team": "Philadelphia Phillies"
   },
   "609280": {
    "name": "Miguel Andujar",
@@ -1523,19 +1528,23 @@
   },
   "664034": {
    "name": "Ty France",
-   "summary": "1 yr, $1.35M (2026)",
-   "total": 1350000,
-   "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 1350000,
+   "summary": "6 yr, $45M (2027-32), 2028-32 player options; click notepad for club option details",
+   "total": 45000000,
+   "years": 6,
+   "start": 2027,
+   "end": 2032,
+   "aav": 7500000,
    "seasons": {
-    "2026": 1350000
+    "2027": 5000000,
+    "2028": 8500000,
+    "2029": 8500000,
+    "2030": 8000000,
+    "2031": 7500000,
+    "2032": 7500000
    },
-   "tags": {
-    "2027": "FREE AGENT"
-   },
-   "source": "FanGraphs Roster Resource, Padres payroll 2026"
+   "tags": {},
+   "source": "FanGraphs Roster Resource, San Diego Padres payroll 2027",
+   "note": "Previous deal: 1 yr, $1.35M (2026)."
   },
   "606996": {
    "name": "Kyle Hart",
@@ -1587,25 +1596,25 @@
   },
   "670970": {
    "name": "Adrian Morejon",
-   "summary": "5 yr, $115M (2027-31)",
+   "summary": "5 yr, $115M (2027-31); deferrals (breakdown TBA) will lower AAV slightly",
    "total": 115000000,
    "years": 5,
    "start": 2027,
    "end": 2031,
    "aav": 23000000,
    "seasons": {
-    "2027": 23000000,
-    "2028": 23000000,
-    "2029": 23000000,
-    "2030": 23000000,
-    "2031": 23000000
+    "2027": 10000000,
+    "2028": 24000000,
+    "2029": 29000000,
+    "2030": 27000000,
+    "2031": 25000000
    },
    "tags": {
     "2032": "FREE AGENT"
    },
    "source": "FanGraphs Roster Resource, Toronto Blue Jays payroll 2027",
-   "note": "Previous deal: 1 yr, $3.9M (2026).",
-   "team": "Toronto Blue Jays"
+   "team": "Toronto Blue Jays",
+   "note": "Previous deal: 1 yr, $3.9M (2026)."
   },
   "657757": {
    "name": "Gavin Sheets",
@@ -1644,41 +1653,43 @@
   },
   "695243": {
    "name": "Mason Miller",
-   "summary": "1 yr, $4M (2026)",
-   "total": 4000000,
-   "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 4000000,
+   "summary": "6 yr, $83M (2027-32), 2031-32 player options; one-time club option for 2y/$65M if first player option is decliend",
+   "total": 83000000,
+   "years": 6,
+   "start": 2027,
+   "end": 2032,
+   "aav": 13833333,
    "seasons": {
-    "2026": 4000000
+    "2027": 3250000,
+    "2028": 13916666,
+    "2029": 13916667,
+    "2030": 13916667,
+    "2031": 19000000,
+    "2032": 19000000
    },
-   "tags": {
-    "2027": "ARB 2",
-    "2028": "ARB 3",
-    "2029": "ARB 4",
-    "2030": "FREE AGENT"
-   },
-   "source": "FanGraphs Roster Resource, Padres payroll 2026"
+   "tags": {},
+   "source": "FanGraphs Roster Resource, San Diego Padres payroll 2027",
+   "note": "Previous deal: 1 yr, $4M (2026)."
   },
   "676664": {
    "name": "JP Sears",
-   "summary": "1 yr, $2.75M (2026)",
-   "total": 2750000,
+   "summary": "1 yr, $1.75M (2027)",
+   "total": 1750000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 2750000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 1750000,
    "seasons": {
-    "2026": 2750000
+    "2027": 1750000
    },
    "tags": {
-    "2027": "ARB 2",
     "2028": "ARB 3",
     "2029": "ARB 4",
     "2030": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, Padres payroll 2026"
+   "source": "FanGraphs Roster Resource, Pittsburgh Pirates payroll 2027",
+   "note": "Previous deal: 1 yr, $2.75M (2026).",
+   "team": "Pittsburgh Pirates"
   },
   "666023": {
    "name": "Freddy Fermin",
@@ -2342,24 +2353,25 @@
   },
   "805999": {
    "name": "A.J. Ewing",
-   "summary": "8 yr, $95M (2027-34), 2035 club option",
+   "summary": "8 yr, $95M (2027-34), 2035 club option; deferrals lower AAV",
    "total": 95000000,
    "years": 8,
    "start": 2027,
    "end": 2034,
-   "aav": 11875000,
+   "aav": 11276764,
    "seasons": {
-    "2027": 11875000,
-    "2028": 11875000,
-    "2029": 11875000,
-    "2030": 11875000,
-    "2031": 11875000,
-    "2032": 11875000,
-    "2033": 11875000
+    "2027": 2250000,
+    "2028": 4250000,
+    "2029": 7250000,
+    "2030": 10250000,
+    "2031": 13250000,
+    "2032": 15250000,
+    "2033": 19250000
    },
    "tags": {},
    "source": "FanGraphs Roster Resource, New York Mets payroll 2027",
-   "note": "Previous deal: 1 yr, $780k (2026)."
+   "note": "Previous deal: 1 yr, $780k (2026).",
+   "team": "New York Mets"
   },
   "804267": {
    "name": "Zac Thornton",
@@ -2428,16 +2440,21 @@
   },
   "518886": {
    "name": "Craig Kimbrel",
-   "summary": "1 yr, $588.235k (2026); $2.5M, prorated",
-   "total": 588235,
+   "summary": "1 yr, $1.5M (2027)",
+   "total": 1500000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 588235,
+   "start": 2027,
+   "end": 2027,
+   "aav": 1500000,
    "seasons": {
-    "2026": 588235
+    "2027": 1500000
    },
-   "source": "FanGraphs Roster Resource, Mets payroll 2026"
+   "source": "FanGraphs Roster Resource, Kansas City Royals payroll 2027",
+   "tags": {
+    "2028": "FREE AGENT"
+   },
+   "note": "Previous deal: 1 yr, $588.235k (2026); $2.5M, prorated.",
+   "team": "Kansas City Royals"
   },
   "660644": {
    "name": "Vidal Bruján",
@@ -2493,23 +2510,22 @@
   },
   "684007": {
    "name": "Shota Imanaga",
-   "summary": "3 yr, $51M (2027-29)",
-   "total": 51000000,
+   "summary": "3 yr, $45M (2027-29), 2030 mutual option; deferrals lower AAV",
+   "total": 45000000,
    "years": 3,
    "start": 2027,
    "end": 2029,
-   "aav": 17000000,
+   "aav": 16802726,
    "seasons": {
-    "2027": 17000000,
+    "2027": 7000000,
     "2028": 17000000,
-    "2029": 17000000
+    "2029": 16500000,
+    "2030": 18000000
    },
-   "tags": {
-    "2030": "FREE AGENT"
-   },
+   "tags": {},
    "source": "FanGraphs Roster Resource, Texas Rangers payroll 2027",
-   "note": "Previous deal: 1 yr, $22.025M (2026).",
-   "team": "Texas Rangers"
+   "team": "Texas Rangers",
+   "note": "Previous deal: 1 yr, $22.025M (2026)."
   },
   "592332": {
    "name": "Kevin Gausman",
@@ -2569,31 +2585,39 @@
   },
   "571510": {
    "name": "Matthew Boyd",
-   "summary": "2 yr, $29M (2025-26), 2027 mutual option",
-   "total": 29000000,
-   "years": 2,
-   "start": 2025,
-   "end": 2026,
-   "aav": 14500000,
+   "summary": "1 yr, $13M (2027)",
+   "total": 13000000,
+   "years": 1,
+   "start": 2027,
+   "end": 2027,
+   "aav": 13000000,
    "seasons": {
-    "2026": 17000000,
-    "2027": 15000000
+    "2027": 13000000
    },
-   "source": "FanGraphs Roster Resource, Cubs payroll 2026"
+   "source": "FanGraphs Roster Resource, Tampa Bay Rays payroll 2027",
+   "tags": {
+    "2028": "FREE AGENT"
+   },
+   "note": "Previous deal: 2 yr, $29M (2025-26), 2027 mutual option.",
+   "team": "Tampa Bay Rays"
   },
   "605280": {
    "name": "Clay Holmes",
-   "summary": "3 yr, $38M (2025-27), 2027 player option",
-   "total": 38000000,
-   "years": 3,
-   "start": 2025,
-   "end": 2027,
-   "aav": 12666667,
+   "summary": "2 yr, $32M (2027-28)",
+   "total": 32000000,
+   "years": 2,
+   "start": 2027,
+   "end": 2028,
+   "aav": 16000000,
    "seasons": {
-    "2026": 13000000,
-    "2027": 12000000
+    "2027": 16000000,
+    "2028": 16000000
    },
-   "source": "FanGraphs Roster Resource, Cubs payroll 2026"
+   "source": "FanGraphs Roster Resource, Los Angeles Dodgers payroll 2027",
+   "tags": {
+    "2029": "FREE AGENT"
+   },
+   "team": "Los Angeles Dodgers"
   },
   "663538": {
    "name": "Nico Hoerner",
@@ -2661,19 +2685,20 @@
   },
   "650644": {
    "name": "Aaron Civale",
-   "summary": "1 yr, $6M (2026)",
-   "total": 6000000,
+   "summary": "1 yr, $4M (2027), 2028 club option",
+   "total": 4000000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 6000000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 4000000,
    "seasons": {
-    "2026": 6000000
+    "2027": 4000000,
+    "2028": 8000000
    },
-   "tags": {
-    "2027": "FREE AGENT"
-   },
-   "source": "FanGraphs Roster Resource, Cubs payroll 2026"
+   "tags": {},
+   "source": "FanGraphs Roster Resource, Boston Red Sox payroll 2027",
+   "note": "Previous deal: 1 yr, $6M (2026).",
+   "team": "Boston Red Sox"
   },
   "608348": {
    "name": "Carson Kelly",
@@ -3352,19 +3377,21 @@
   },
   "662139": {
    "name": "Daulton Varsho",
-   "summary": "1 yr, $10.75M (2026)",
-   "total": 10750000,
+   "summary": "1 yr, $12M (2027)",
+   "total": 12000000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 10750000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 12000000,
    "seasons": {
-    "2026": 10750000
+    "2027": 12000000
    },
    "tags": {
-    "2027": "FREE AGENT"
+    "2028": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, Astros payroll 2026"
+   "source": "FanGraphs Roster Resource, Philadelphia Phillies payroll 2027",
+   "note": "Previous deal: 1 yr, $10.75M (2026).",
+   "team": "Philadelphia Phillies"
   },
   "650556": {
    "name": "Bryan Abreu",
@@ -3388,19 +3415,20 @@
   },
   "595345": {
    "name": "Steven Okert",
-   "summary": "1 yr, $2.325M (2026)",
-   "total": 2325000,
+   "summary": "1 yr, $7M (2027), 2028 club option",
+   "total": 7000000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 2325000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 7000000,
    "seasons": {
-    "2026": 2325000
+    "2027": 6000000,
+    "2028": 7500000
    },
-   "tags": {
-    "2027": "FREE AGENT"
-   },
-   "source": "FanGraphs Roster Resource, Astros payroll 2026"
+   "tags": {},
+   "source": "FanGraphs Roster Resource, Minnesota Twins payroll 2027",
+   "note": "Previous deal: 1 yr, $2.325M (2026).",
+   "team": "Minnesota Twins"
   },
   "660853": {
    "name": "Enyel De Los Santos",
@@ -3830,19 +3858,19 @@
   },
   "669456": {
    "name": "Shane Bieber",
-   "summary": "2 yr, $26M (2025-26; 2026 player option exercised)",
-   "total": 26000000,
-   "years": 2,
-   "start": 2025,
-   "end": 2026,
-   "aav": 14555102,
+   "summary": "1 yr, $6M (2027), 2028 mutual option",
+   "total": 6000000,
+   "years": 1,
+   "start": 2027,
+   "end": 2027,
+   "aav": 6000000,
    "seasons": {
-    "2026": 16000000
+    "2027": 6000000
    },
-   "tags": {
-    "2027": "FREE AGENT"
-   },
-   "source": "FanGraphs Roster Resource, Blue Jays payroll 2026"
+   "tags": {},
+   "source": "FanGraphs Roster Resource, San Diego Padres payroll 2027",
+   "note": "Previous deal: 2 yr, $26M (2025-26; 2026 player option exercised).",
+   "team": "San Diego Padres"
   },
   "623993": {
    "name": "Anthony Santander",
@@ -3933,18 +3961,21 @@
   },
   "664702": {
    "name": "Myles Straw",
-   "summary": "5 yr, $25M (2022-26), 2027-28 club options",
-   "total": 25000000,
-   "years": 5,
-   "start": 2022,
-   "end": 2026,
-   "aav": 7775000,
+   "summary": "1 yr, $4.5M (2027)",
+   "total": 4500000,
+   "years": 1,
+   "start": 2027,
+   "end": 2027,
+   "aav": 4500000,
    "seasons": {
-    "2026": 7400000,
-    "2027": 8000000,
-    "2028": 8500000
+    "2027": 4500000
    },
-   "source": "FanGraphs Roster Resource, Blue Jays payroll 2026"
+   "source": "FanGraphs Roster Resource, Kansas City Royals payroll 2027",
+   "tags": {
+    "2028": "FREE AGENT"
+   },
+   "note": "Previous deal: 5 yr, $25M (2022-26), 2027-28 club options.",
+   "team": "Kansas City Royals"
   },
   "453286": {
    "name": "Max Scherzer",
@@ -4947,19 +4978,22 @@
   },
   "656876": {
    "name": "Drew Rasmussen",
-   "summary": "3 yr, $16M (2025-27; 2027 club option exercised)",
-   "total": 16000000,
+   "summary": "3 yr, $60M (2027-29)",
+   "total": 60000000,
    "years": 3,
-   "start": 2025,
-   "end": 2027,
-   "aav": 8000000,
+   "start": 2027,
+   "end": 2029,
+   "aav": 20000000,
    "seasons": {
-    "2027": 8000000
+    "2027": 18000000,
+    "2028": 17000000,
+    "2029": 25000000
    },
    "source": "FanGraphs Roster Resource, Tampa Bay Rays payroll 2027",
    "tags": {
-    "2028": "FREE AGENT"
-   }
+    "2030": "FREE AGENT"
+   },
+   "team": "Tampa Bay Rays"
   },
   "642547": {
    "name": "Freddy Peralta",
@@ -5085,20 +5119,21 @@
   },
   "642121": {
    "name": "Cole Sulser",
-   "summary": "1 yr, $1.05M (2026); split contract; $600k in minors",
-   "total": 1050000,
+   "summary": "1 yr, $1.25M (2027)",
+   "total": 1250000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 1050000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 1250000,
    "seasons": {
-    "2026": 1050000
+    "2027": 1250000
    },
    "tags": {
-    "2027": "ARB 3",
     "2028": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, Rays payroll 2026"
+   "source": "FanGraphs Roster Resource, Cincinnati Reds payroll 2027",
+   "note": "Previous deal: 1 yr, $1.05M (2026); split contract; $600k in minors.",
+   "team": "Cincinnati Reds"
   },
   "663611": {
    "name": "Nick Madrigal",
@@ -5781,21 +5816,22 @@
   },
   "670042": {
    "name": "Luke Raley",
-   "summary": "1 yr, $2.05M (2026)",
-   "total": 2050000,
+   "summary": "1 yr, $3.25M (2027)",
+   "total": 3250000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 2050000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 3250000,
    "seasons": {
-    "2026": 2050000
+    "2027": 3250000
    },
    "tags": {
-    "2027": "ARB 2",
     "2028": "ARB 3",
     "2029": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, Mariners payroll 2026"
+   "source": "FanGraphs Roster Resource, Texas Rangers payroll 2027",
+   "note": "Previous deal: 1 yr, $2.05M (2026).",
+   "team": "Texas Rangers"
   },
   "666374": {
    "name": "Matt Brash",
@@ -6382,22 +6418,24 @@
   },
   "671737": {
    "name": "Taj Bradley",
-   "summary": "1 yr, $802.05k (2026)",
-   "total": 802050,
-   "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 802050,
+   "summary": "5 yr, $72M (2027-31)",
+   "total": 72000000,
+   "years": 5,
+   "start": 2027,
+   "end": 2031,
+   "aav": 14400000,
    "seasons": {
-    "2026": 802050
+    "2027": 14400000,
+    "2028": 14400000,
+    "2029": 14400000,
+    "2030": 14400000,
+    "2031": 14400000
    },
    "tags": {
-    "2027": "ARB 1",
-    "2028": "ARB 2",
-    "2029": "ARB 3",
-    "2030": "FREE AGENT"
+    "2032": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, Twins payroll 2026"
+   "source": "FanGraphs Roster Resource, Minnesota Twins payroll 2027",
+   "note": "Previous deal: 1 yr, $802.05k (2026)."
   },
   "686797": {
    "name": "Brooks Lee",
@@ -7708,19 +7746,21 @@
   },
   "650402": {
    "name": "Gleyber Torres",
-   "summary": "1 yr, $22.025M (2026)",
-   "total": 22025000,
+   "summary": "1 yr, $12M (2027)",
+   "total": 12000000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 22025000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 12000000,
    "seasons": {
-    "2026": 22025000
+    "2027": 12000000
    },
    "tags": {
-    "2027": "FREE AGENT"
+    "2028": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, Tigers payroll 2026"
+   "source": "FanGraphs Roster Resource, Philadelphia Phillies payroll 2027",
+   "note": "Previous deal: 1 yr, $22.025M (2026).",
+   "team": "Philadelphia Phillies"
   },
   "445276": {
    "name": "Kenley Jansen",
@@ -8942,17 +8982,21 @@
   },
   "605488": {
    "name": "Jeffrey Springs",
-   "summary": "4 yr, $31M (2023-26), 2027 club option",
-   "total": 31000000,
-   "years": 4,
-   "start": 2023,
-   "end": 2026,
-   "aav": 10875000,
+   "summary": "1 yr, $4M (2027)",
+   "total": 4000000,
+   "years": 1,
+   "start": 2027,
+   "end": 2027,
+   "aav": 4000000,
    "seasons": {
-    "2026": 10500000,
-    "2027": 15000000
+    "2027": 4000000
    },
-   "source": "FanGraphs Roster Resource, Athletics payroll 2026"
+   "source": "FanGraphs Roster Resource, Tampa Bay Rays payroll 2027",
+   "tags": {
+    "2028": "FREE AGENT"
+   },
+   "note": "Previous deal: 4 yr, $31M (2023-26), 2027 club option.",
+   "team": "Tampa Bay Rays"
   },
   "643410": {
    "name": "Mark Leiter Jr.",
@@ -9537,12 +9581,12 @@
   },
   "669432": {
    "name": "Trevor Rogers",
-   "summary": "5 yr, $120M (2027-31), 2032 mutual option; deferrals (breakdown TBA) will lower AAV slightly",
+   "summary": "5 yr, $120M (2027-31), 2032 mutual option; deferrals lower AAV slightly",
    "total": 120000000,
    "years": 5,
    "start": 2027,
    "end": 2031,
-   "aav": 24000000,
+   "aav": 23259683,
    "seasons": {
     "2027": 17000000,
     "2028": 23000000,
@@ -10113,19 +10157,19 @@
   },
   "643396": {
    "name": "Isiah Kiner-Falefa",
-   "summary": "1 yr, $6M (2026)",
-   "total": 6000000,
-   "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 6000000,
+   "summary": "2 yr, $12M (2027)",
+   "total": 12000000,
+   "years": 2,
+   "start": 2027,
+   "end": 2027,
+   "aav": 27000000,
    "seasons": {
-    "2026": 6000000
+    "2027": 4500000
    },
-   "tags": {
-    "2027": "FREE AGENT"
-   },
-   "source": "FanGraphs Roster Resource, Red Sox payroll 2026"
+   "tags": {},
+   "source": "FanGraphs Roster Resource, Athletics payroll 2027",
+   "note": "Previous deal: 1 yr, $6M (2026).",
+   "team": "Athletics"
   },
   "676477": {
    "name": "Garrett Whitlock",
@@ -10267,21 +10311,22 @@
   },
   "657136": {
    "name": "Connor Wong",
-   "summary": "1 yr, $1.375M (2026)",
-   "total": 1375000,
+   "summary": "1 yr, $1.225M (2027)",
+   "total": 1225000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 1375000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 1225000,
    "seasons": {
-    "2026": 1375000
+    "2027": 1225000
    },
    "tags": {
-    "2027": "ARB 2",
     "2028": "ARB 3",
     "2029": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, Red Sox payroll 2026"
+   "source": "FanGraphs Roster Resource, Pittsburgh Pirates payroll 2027",
+   "note": "Previous deal: 1 yr, $1.375M (2026).",
+   "team": "Pittsburgh Pirates"
   },
   "642201": {
    "name": "Eli White",
@@ -11210,15 +11255,16 @@
    "end": 2030,
    "aav": 13750000,
    "seasons": {
-    "2027": 13750000,
-    "2028": 13750000,
-    "2029": 13750000,
-    "2030": 13750000,
-    "2031": 22000000
+    "2027": 6500000,
+    "2028": 11500000,
+    "2029": 18000000,
+    "2030": 18500000,
+    "2031": 22500000
    },
    "tags": {},
    "source": "FanGraphs Roster Resource, St. Louis Cardinals payroll 2027",
-   "note": "Previous deal: 1 yr, $3.3M (2026)."
+   "note": "Previous deal: 1 yr, $3.3M (2026).",
+   "team": "St. Louis Cardinals"
   },
   "669357": {
    "name": "Nolan Gorman",
@@ -13201,19 +13247,21 @@
   },
   "664126": {
    "name": "Pete Fairbanks",
-   "summary": "1 yr, $13M (2026)",
-   "total": 13000000,
+   "summary": "1 yr, $4M (2027)",
+   "total": 4000000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 13000000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 4000000,
    "seasons": {
-    "2026": 13000000
+    "2027": 4000000
    },
    "tags": {
-    "2027": "FREE AGENT"
+    "2028": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, Marlins payroll 2026"
+   "source": "FanGraphs Roster Resource, St. Louis Cardinals payroll 2027",
+   "note": "Previous deal: 1 yr, $13M (2026).",
+   "team": "St. Louis Cardinals"
   },
   "645261": {
    "name": "Sandy Alcantara",
@@ -13509,14 +13557,15 @@
     "2027": 9285714,
     "2028": 9285714,
     "2029": 9285714,
-    "2030": 9285714,
-    "2031": 9285714,
+    "2030": 9285715,
+    "2031": 9285715,
     "2032": 9285715,
     "2033": 9285715
    },
    "tags": {},
    "source": "FanGraphs Roster Resource, Miami Marlins payroll 2027",
-   "note": "Previous deal: 1 yr, $791.5k (2026)."
+   "note": "Previous deal: 1 yr, $791.5k (2026).",
+   "team": "Miami Marlins"
   },
   "665052": {
    "name": "Griffin Conine",
@@ -16128,17 +16177,21 @@
   },
   "647336": {
    "name": "Michael Soroka",
-   "summary": "1 yr, $7.5M (2026), 2027 mutual option",
-   "total": 7500000,
+   "summary": "1 yr, $16.5M (2027)",
+   "total": 16500000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 7500000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 16500000,
    "seasons": {
-    "2026": 6500000,
-    "2027": 10000000
+    "2027": 16500000
    },
-   "source": "FanGraphs Roster Resource, Diamondbacks payroll 2026"
+   "source": "FanGraphs Roster Resource, Milwaukee Brewers payroll 2027",
+   "tags": {
+    "2028": "FREE AGENT"
+   },
+   "note": "Previous deal: 1 yr, $7.5M (2026), 2027 mutual option.",
+   "team": "Milwaukee Brewers"
   },
   "679885": {
    "name": "Justin Martinez",
@@ -16210,19 +16263,21 @@
   },
   "545121": {
    "name": "Ildemaro Vargas",
-   "summary": "1 yr, $1.4M (2026)",
-   "total": 1400000,
+   "summary": "1 yr, $3M (2027)",
+   "total": 3000000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 1400000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 3000000,
    "seasons": {
-    "2026": 1400000
+    "2027": 3000000
    },
    "tags": {
-    "2027": "FREE AGENT"
+    "2028": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, Diamondbacks payroll 2026"
+   "source": "FanGraphs Roster Resource, Miami Marlins payroll 2027",
+   "note": "Previous deal: 1 yr, $1.4M (2026).",
+   "team": "Miami Marlins"
   },
   "642701": {
    "name": "Dennis Santana",
@@ -16699,19 +16754,21 @@
   },
   "545341": {
    "name": "Randal Grichuk",
-   "summary": "1 yr, $1.25M (2026)",
-   "total": 1250000,
+   "summary": "1 yr, $5M (2027)",
+   "total": 5000000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 1250000,
+   "start": 2027,
+   "end": 2027,
+   "aav": 5000000,
    "seasons": {
-    "2026": 1250000
+    "2027": 5000000
    },
    "tags": {
-    "2027": "FREE AGENT"
+    "2028": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, White Sox payroll 2026"
+   "source": "FanGraphs Roster Resource, Miami Marlins payroll 2027",
+   "note": "Previous deal: 1 yr, $1.25M (2026).",
+   "team": "Miami Marlins"
   },
   "670950": {
    "name": "Trevor Richards",
@@ -16836,22 +16893,22 @@
   },
   "669684": {
    "name": "Chris Murphy",
-   "summary": "1 yr, $797.25k (2026)",
-   "total": 797250,
+   "summary": "1 yr, $845k (2027); 2027 league min. plus $45k (this is a placeholder)",
+   "total": 845000,
    "years": 1,
-   "start": 2026,
-   "end": 2026,
-   "aav": 797250,
+   "start": 2027,
+   "end": 2027,
+   "aav": 845000,
    "seasons": {
-    "2026": 797250
+    "2027": 845000
    },
    "tags": {
-    "2027": "ARB 1",
     "2028": "ARB 2",
     "2029": "ARB 3",
     "2030": "FREE AGENT"
    },
-   "source": "FanGraphs Roster Resource, White Sox payroll 2026"
+   "source": "FanGraphs Roster Resource, Chicago White Sox payroll 2027",
+   "note": "Previous deal: 1 yr, $797.25k (2026)."
   },
   "663436": {
    "name": "Davis Martin",
@@ -17225,6 +17282,63 @@
    },
    "source": "FanGraphs Roster Resource, Arizona Diamondbacks payroll 2027",
    "team": "Arizona Diamondbacks"
+  },
+  "663929": {
+   "name": "Riley Thompson",
+   "summary": "2 yr, $7M (2027-28)",
+   "total": 7000000,
+   "years": 2,
+   "start": 2027,
+   "end": 2028,
+   "aav": 3500000,
+   "seasons": {
+    "2027": 3500000,
+    "2028": 3500000
+   },
+   "tags": {
+    "2029": "FREE AGENT"
+   },
+   "source": "FanGraphs Roster Resource, New York Mets payroll 2027",
+   "team": "New York Mets"
+  },
+  "621368": {
+   "name": "Taylor Hearn",
+   "summary": "1 yr, $2.5M (2027), 2028 club option",
+   "total": 2500000,
+   "years": 1,
+   "start": 2027,
+   "end": 2027,
+   "aav": 2500000,
+   "seasons": {
+    "2027": 2500000,
+    "2028": 2750000
+   },
+   "tags": {
+    "2029": "ARB 3"
+   },
+   "source": "FanGraphs Roster Resource, Washington Nationals payroll 2027",
+   "team": "Washington Nationals"
+  },
+  "808955": {
+   "name": "Hiromi Itoh",
+   "summary": "1 yr, $8M (2027), 2028 club option",
+   "total": 8000000,
+   "years": 1,
+   "start": 2027,
+   "end": 2027,
+   "aav": 8000000,
+   "seasons": {
+    "2027": 7000000,
+    "2028": 11000000
+   },
+   "tags": {
+    "2029": "Pre-ARB",
+    "2030": "ARB 1",
+    "2031": "ARB 2",
+    "2032": "ARB 3"
+   },
+   "source": "FanGraphs Roster Resource, Chicago Cubs payroll 2027",
+   "team": "Chicago Cubs"
   }
  }
 }

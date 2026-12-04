@@ -1422,12 +1422,30 @@ fetch('photos.json?ts=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.
   photoMap = d || {};
   try { if (modalPid && !isTeamPid(modalPid)) $('modalHeadshot').src = payloadImageURL(modalPid, isMgrView()); } catch (e) {}
 }).catch(() => {});
+// ESPN headshots (used while MLB's own photos are unavailable). espn.json maps MLB player id -> ESPN
+// athlete id. Flip HEADSHOT_SOURCE back to 'mlb' once the Stats API photos return. Anyone missing from
+// the map (or whose ESPN image fails to load) falls back to MLB's photo automatically.
+const HEADSHOT_SOURCE = 'espn';
+const espnURL = id => `https://a.espncdn.com/i/headshots/mlb/players/full/${id}.png`;
+let espnMap = {};
+fetch('espn.json?ts=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : {}).then(d => {
+  espnMap = (d && d.players) || {};
+  try { if (modalPid && !isTeamPid(modalPid)) $('modalHeadshot').src = payloadImageURL(modalPid, isMgrView()); } catch (e) {}
+}).catch(() => {});
+// If an ESPN image 404s or is blocked, swap that <img> to MLB's photo once.
+document.addEventListener('error', ev => {
+  const im = ev.target;
+  if (!im || im.tagName !== 'IMG' || !/a\.espncdn\.com\/i\/headshots\/mlb\/players\/full\/(\d+)/.test(im.src || '')) return;
+  const espnId = RegExp.$1, pid = Object.keys(espnMap).find(k => String(espnMap[k]) === espnId);
+  if (pid && !im.dataset.mlbFallback) { im.dataset.mlbFallback = '1'; im.src = headshotURL(pid); }
+}, true);
 const isMgrView = () => !!(modalRow && modalRow.mgr) || (typeof modalTab !== 'undefined' && modalTab === 'managing');
 // Players whose lower third should show a name different from MLB's listing (e.g. the middle name).
 const NAME_OVERRIDES = { '669432': "Trevor J'Daniel Rogers" };
 const graphicName = (pid, name) => NAME_OVERRIDES[String(pid)] || name;
 const payloadImageURL = (pid, asMgr) => isTeamPid(pid) ? teamSpotURL(teamIdFromPid(pid))
-  : ((asMgr && photoMap['m:' + pid]) || photoMap[pid] || headshotURL(pid));
+  : ((asMgr && photoMap['m:' + pid]) || photoMap[pid]
+     || (HEADSHOT_SOURCE === 'espn' && espnMap[pid] ? espnURL(espnMap[pid]) : headshotURL(pid)));
 
 async function fetchStat(pid, group, tf, year) {
   const base = `${statsBase(pid)}/stats?season=${year}&group=${group}`;
@@ -3698,7 +3716,9 @@ async function renderLowerThird(data, row, pid) {
     document.fonts.load('700 18px "Sofia Sans Extra Condensed"'),
     document.fonts.load('800 40px "Sofia Sans Extra Condensed"'),
   ]);
-  let img = await loadSafeImage(payloadImageURL(pid, !!(row && row.pos === 'MANAGER')));
+  const photoSrc = payloadImageURL(pid, !!(row && row.pos === 'MANAGER'));
+  let img = await loadSafeImage(photoSrc);
+  if (!img && photoSrc.includes('espncdn.com')) img = await loadSafeImage(headshotURL(pid));   // ESPN blocked/missing -> MLB
   // If the badge host doesn't allow cross-origin canvas reads it comes back null — fall back to
   // the cap logo so a downloaded PNG still carries a mark rather than "NO PHOTO".
   if (!img && isTeamPid(pid)) img = await loadSafeImage(logoURL(teamIdFromPid(pid)));

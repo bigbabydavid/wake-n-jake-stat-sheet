@@ -161,7 +161,7 @@
   .modal-close:hover{color:var(--accent);border-color:var(--accent)}
   .modal-head{display:flex;align-items:center;gap:14px;margin-bottom:12px;padding-right:38px}
   .modal-headshot{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:center;
-    background:var(--chrome);border:2px solid var(--grid);flex:none}
+    background:#FBF7EC;border:2px solid var(--grid);flex:none}
   /* club marks are wider than they are tall and often sit off-centre in their own canvas —
      contain + centred position shows the whole mark centred rather than cropping it */
   .modal-headshot.is-team{object-fit:cover;object-position:center;background:#FBF7EC;padding:0}
@@ -307,7 +307,7 @@
     padding:0 40px;background-color:#17AE6C;border:6px solid #F7C600;border-radius:18px;
     box-sizing:border-box; opacity:0; pointer-events:none; transition:opacity .35s ease}
   .lt-bar.lt-visible{opacity:1}
-  .lt-headshot{width:150px;height:150px;border-radius:50%;object-fit:cover;background:#1A1A1A;
+  .lt-headshot{width:150px;height:150px;border-radius:50%;object-fit:cover;background:#FBF7EC;
     border:5px solid #F7C600;flex:none}
   /* Club marks are dark and detailed — on the dark circle they vanish. Give them a light
      backing, show the whole mark rather than cropping it, and inset it off the gold ring. */
@@ -3749,6 +3749,7 @@ async function renderLowerThird(data, row, pid) {
     ctx.restore();
   } else if (img) {
     ctx.save(); ctx.clip();
+    ctx.fillStyle = '#FBF7EC'; ctx.fillRect(cx - r, cy - r, r * 2, r * 2);   // light backing behind transparent headshots
     const size = r * 2, scale = Math.max(size / img.width, size / img.height);
     const iw = img.width * scale, ih = img.height * scale;
     ctx.drawImage(img, cx - iw / 2, cy - ih / 2, iw, ih);
